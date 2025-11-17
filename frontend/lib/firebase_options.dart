@@ -44,9 +44,9 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyA1G3K7TCrZMQpP37Lv8fGOzqpzBQVPCDI',
     appId: '1:424136555923:web:3cd4aea033d56784debc66',
     messagingSenderId: '424136555923',
-    projectId: 'ai-study-assistant-d8ddf',
-    authDomain: 'ai-study-assistant-d8ddf.firebaseapp.com',
-    storageBucket: 'ai-study-assistant-d8ddf.firebasestorage.app',
+    projectId: 'study-assistance-d0878',
+    authDomain: 'study-assistance-d0878.firebaseapp.com',
+    storageBucket: 'study-assistance-d0878.firebasestorage.app',
     measurementId: 'G-S06KEV7B1S',
   );
 
