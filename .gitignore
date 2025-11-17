@@ -1,0 +1,86 @@
+# ===================================================================
+# Secrets and Credentials
+# NEVER commit secret keys, credentials, or environment-specific files.
+# ===================================================================
+.env
+.env.*
+!.env.example
+firebase-credentials.json
+
+
+# ===================================================================
+# Python / Backend
+# ===================================================================
+
+# Compiled Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+venv/
+# --- THIS IS THE FIX ---
+# Remove the leading slash to make the pattern more robust
+backend/venv/
+
+
+# ===================================================================
+# Node.js / Frontend
+# ===================================================================
+
+# Log files
+npm-debug.log*
+yarn-error.log
+yarn-debug.log
+pnpm-debug.log
+
+# Local environment overrides (for frontend)
+/frontend/.env.local
+/frontend/.env.*.local
+
+
+# ===================================================================
+# IDE and Editor Configuration
+# Keep your repository clean of personal editor settings.
+# ===================================================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+
+# ===================================================================
+# Operating System Files
+# ===================================================================
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Linux
+*~
+
+# Log files
+*.log
+npm-debug.log*
+yarn-error.log
+# ... other log files

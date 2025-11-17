@@ -1,0 +1,38 @@
+# ===================================================================
+# Python Dependencies for AI Study Assistant Backend
+#
+# To install all of these packages, run the following command
+# in your activated virtual environment:
+# pip install -r requirements.txt
+# ===================================================================
+
+# Python Web Framework
+Flask
+Flask-CORS
+
+# Google Services & AI
+firebase-admin
+google-generativeai
+google-api-core
+
+# Caching
+redis
+
+# Configuration
+python-dotenv
+
+# Text Processing & Markdown
+markdown
+html2text
+langchain-text-splitters
+
+# File System, Hashing, and Git Integration
+GitPython
+
+# Image & PDF Processing (Required for OCR and complex PDF handling)
+pytesseract
+Pillow
+PyPDF2
+PyMuPDF
+opencv-python
+numpy
